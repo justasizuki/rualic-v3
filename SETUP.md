@@ -14,12 +14,12 @@ drop policy if exists "up" on storage.objects;
 create policy "up" on storage.objects for insert with check(bucket_id='media');
 
 ## 2. Push to a NEW GitHub repo (Termux)
-cd ~ && rm -rf rualic-v3 && unzip -o ~/storage/downloads/rualic-v3.zip && cd rualic-v3
-git init -b main && git add -A && git commit -m "Rualic v3"
-gh repo create rualic-v3 --public --source=. --push
+cd ~ && rm -rf rualic-v5 && unzip -o ~/storage/downloads/rualic-v5.zip && cd rualic-v5
+git init -b main && git add -A && git commit -m "Rualic v5"
+gh repo create rualic-v5 --public --source=. --push
 
 ## 3. Netlify (new site from GitHub)
-Add new site -> Import an existing project -> GitHub -> rualic-v3
+Add new site -> Import an existing project -> GitHub -> rualic-v5
 Build command: empty. Publish directory: .
 Then Domains -> add rualic.xyz.
 

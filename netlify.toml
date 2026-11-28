@@ -6,10 +6,3 @@
   from = "/v/*"
   to = "/video.html"
   status = 200
-[[edge_functions]]
-  path = "/v/*"
-  function = "og"
-[[headers]]
-  for = "/v/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"

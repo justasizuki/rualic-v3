@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /v/
 Sitemap: https://rualic.xyz/sitemap.xml
